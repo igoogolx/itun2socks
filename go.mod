@@ -17,7 +17,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/atomic v1.12.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	golang.zx2c4.com/wireguard/windows v1.1.1
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 )
